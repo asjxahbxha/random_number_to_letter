@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #f0f0f0;
+        }
+
+        .buttons{
+            margin-top: 20%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        button{
+            color: white;
+            border-radius: 5px;
+            border: 0px;
+            width: 300px;
+            height: 40px;
+            font-size: 20px;
+        }
+
+
+        @media(max-width: 500px){
+            .buttons{
+                margin-top: 20%;
+                flex-direction: column;
+                align-items: center;
+            }
+
+        }
+
+        .letter{
+            background-color: #007904;
+        }
+        .ten{
+            background-color: #004385;
+        }
+        .hundred{
+            background-color: rgb(162, 49, 0);
+        }
+        .sauthed{
+            background-color: rgb(145, 0, 198);
+        }
+    </style>
+</head>
+<body>
+    <div class="buttons">
+        <a href="letter.html"><button class="letter">Letter random</button></a>
+        <a href="10.html"><button class="ten">1 to 10 random</button></a>
+        <a href="100.html"><button  class="hundred">1 to 100 random</button></a>
+        <a href="1000.html"><button class="sauthed">1 to 1000 random</button></a>
+    </div>
+</body>
+</html>
